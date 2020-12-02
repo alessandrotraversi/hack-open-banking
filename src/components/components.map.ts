@@ -1,0 +1,23 @@
+/*
+** COMPONENTS MAP
+*/
+
+// START
+import HelloWorld from './start/HelloWorld.vue'
+
+// SHARED
+import BaseInput from './baseInput/BaseInput.vue'
+import BaseSelect from './baseSelect/BaseSelect.vue'
+import BaseButton from './baseButton/BaseButton.vue'
+
+import AppFeedback from './appFeedback/AppFeedback.vue'
+
+const componentMap = {
+  HelloWorld,
+  BaseInput,
+  BaseButton,
+  BaseSelect,
+  AppFeedback
+}
+
+export default componentMap
