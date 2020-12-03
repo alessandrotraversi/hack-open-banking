@@ -2,15 +2,41 @@
 ** COMPONENTS MAP
 */
 
+
 // START
-import HomeStart from './start/Home.vue'
-import AboutStart from './start/About.vue'
+import HomeStart from './public/start/Home.vue'
+import AboutStart from './public/start/About.vue'
 
-// SHARED
-import HomePage from './home/index.vue' // shared progressbar component
+// PUBLIC
+import HomePage from './public/home/index.vue'
 
-export {
+// PRIVATE
+import Dashboard from './private/dashboard/index.vue'
+import Profile from './private/profile/index.vue'
+import Financial from './private/financial/index.vue'
+import Suggestions from './private/suggestions/index.vue'
+import Funds from './private/funds/index.vue'
+import Fund from './private/fund/index.vue'
+import Wallet from './private/wallet/index.vue'
+import Account from './private/account/index.vue'
+
+const viewsMap = {
+  // START
   HomeStart,
   AboutStart,
-  HomePage
+
+  // PUBLIC
+  HomePage,
+
+  // PRIVATE
+  Dashboard,
+  Profile,
+  Financial,
+  Suggestions,
+  Funds,
+  Fund,
+  Wallet,
+  Account
 }
+
+export default viewsMap

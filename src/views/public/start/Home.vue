@@ -1,6 +1,6 @@
 <template lang="pug">
 .home
-  img(alt="Vue logo" src="../../assets/images/logo.png")/
+  img(alt="Vue logo" src="../../../assets/images/logo.png")/
   HelloWorld(msg="Welcome to Your Vue.js + TypeScript App")/
   BaseButton.c-btn--sm-brand-filled Nuova azione
   br/
