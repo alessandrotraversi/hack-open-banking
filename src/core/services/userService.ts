@@ -1,29 +1,26 @@
 import api from './api'
-import { AuthService } from '@/services/authService'
+import authService from '../services/authService'
 
-import { ResponseWrapper, ErrorWrapper } from './utils'
+import utilService from './utils'
 
-import { BaseService } from './baseService'
+const entity = 'users'
 
-export class UsersService extends BaseService {
-  static get entity ():string {
-    return 'users'
-  }
+async function getCurrent () {
+  const isAuth:boolean = authService.getIsAuth()
 
-  static async getCurrent () {
-    const isAuth:boolean = AuthService.getIsAuth()
+  if (isAuth) {
+    try {
+      const response = await api.get(`${entity}/current`)
+      const message = `Selected ${entity} updated`
 
-    if (isAuth) {
-      try {
-        const response = await api.get(`${this.entity}/current`)
-        const message = `Selected ${this.entity} updated`
+      return utilService.responseWrapper(response.data.data, response.status, message)
+    } catch (error) {
+      const message = error.response.data ? error.response.data.error : error.response.statusText
 
-        return new ResponseWrapper(response, response.data.data, message)
-      } catch (error) {
-        const message = error.response.data ? error.response.data.error : error.response.statusText
-
-        throw new ErrorWrapper(error, message)
-      }
+      throw utilService.errorWrapper(error.response.statusCode, message)
     }
   }
+}
+export default {
+  getCurrent
 }
