@@ -20,6 +20,10 @@ import InfoSection from './product/InfoSection.vue'
 import TablesSection from './product/TablesSection.vue'
 import UserBalance from './userBalance/UserBalance.vue'
 
+import FiltersIA from './filtersPopup/FiltersIA.vue'
+import FiltersProfile from './filtersPopup/FiltersProfile.vue'
+import FiltersUser from './filtersPopup/FiltersUser.vue'
+
 const componentMap = {
   BaseInput,
   BaseButton,
@@ -32,7 +36,10 @@ const componentMap = {
   InfoSection,
   TablesSection,
   UserBalance,
-  LineChart
+  LineChart,
+  FiltersIA,
+  FiltersProfile,
+  FiltersUser
 }
 
 export default componentMap

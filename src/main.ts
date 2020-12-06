@@ -15,10 +15,10 @@ import { VuelidatePlugin } from '@vuelidate/core' //TODO: implement validation
 // FONTAWESOME icon set
 // https://www.npmjs.com/package/@fortawesome/vue-fontawesome
 import { library } from '@fortawesome/fontawesome-svg-core'
-import { faUserSecret } from '@fortawesome/free-solid-svg-icons'
+import { faUserSecret, faTimes } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
 
-library.add(faUserSecret)
+library.add(faUserSecret, faTimes)
 
 // MONALISA css base framework
 // https://github.com/LeonardoDalessandro/Monalisa

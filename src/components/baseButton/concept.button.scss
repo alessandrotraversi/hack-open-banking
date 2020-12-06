@@ -76,7 +76,10 @@ $c1: $color-brand-1; $c2: #fff;
   &.c-btn--sm-brand-filled{
     @include extend-array('btn-', 'shape-default', 'default-sm', 'font-sm', 'skin-filled-brand', 'cursor', 'shadow')
   }
-  &.c-btn--sm-brand-stroked{
+  &.c-btn--sm-brand-circular-filled{
+    @include extend-array('btn-', 'shape-circle', 'regular-sm', 'font-sm', 'skin-stroked-brand', 'cursor')
+  }
+  &.c-btn--md-brand-circular-filled{
     @include extend-array('btn-', 'shape-circle', 'regular-sm', 'font-sm', 'skin-stroked-brand', 'cursor')
   }
 

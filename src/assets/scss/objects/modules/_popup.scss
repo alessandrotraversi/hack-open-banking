@@ -1,0 +1,83 @@
+/*
+  OBJECTS => POPUP
+*/
+
+/*******************
+** === STYLES === **
+*******************/
+
+// POPUP GENERAL LAYOUT
+%popup-layout{
+  position: fixed;
+  z-index: 99999;
+  top:0;
+  left: 0;
+  width: 100vw;
+  min-height: 110vh;
+}
+
+// POPUP OVERLAY LAYOUT
+%popup-overlay-layout{
+  width: 100vw;
+  min-height: 110vh;
+}
+
+// POPUP OVERLAY SKIN
+%popup-overlay-skin{
+  $c1: rgba(0,0,0,0.7);
+  background-color: $c1;
+  cursor: pointer;
+}
+
+// POPUP WRAPPER LAYOUT
+$t1: 70px; $t2: 70px; $t3: 70px; $t4: 70px; $t5: 70px;
+$w1: 700px; $w2: 700px; $w3: 700px; $w4: 700px; $w5: 700px;
+$v1: 40px; $v2: 5px; $v3: 5px; $v4: 5px; $v5: 5px;
+%popup-wrapper-layout{
+  @include responsive-prop('top', $t1, $t2, $t3, $t4, $t5);
+  @include responsive-prop('width', $w1, $w2, $w3, $w4, $w5);
+  @include responsive-prop('margin-left', $w1/-2, $w2/-2, $w3/-2, $w4/-2, $w5/-2);
+  @include responsive-prop('padding', $v1, $v2, $v3, $v4, $v5);
+
+  position: absolute;
+  left: 50%
+}
+
+// POPUP WRAPPER SKIN
+%popup-wrapper-skin{
+  $c1: #fff;
+  background-color: $c1;
+
+  @include shadow(0px, 0px, 10px, 0px, rgba(0,0,0,0.3));
+}
+
+// POPUP TITLE LAYOUT
+$w1: 300px; $w2: 300px; $w3: 300px; $w4: 300px; $w5: 300px;
+%popup-title-layout{
+  @include responsive-prop('width', $w1, $w2, $w3, $w4, $w5);
+}
+
+// POPUP TITLE FONT
+$f1: 22px; $f2: 16px; $f3: 16px; $f4: 16px; $f5: 16px;
+%popup-title-font{
+  @include responsive-prop('font-size', $f1, $f2, $f3, $f4, $f5);
+}
+
+/*******************
+** === RENDER === **
+*******************/
+.o-popup{
+  @include extend-array('popup-', 'layout');
+
+  .o-popup__overlay{
+    @include extend-array('popup-overlay-', 'layout', 'skin');
+  }
+
+  .o-popup__wrapper{
+    @include extend-array('popup-wrapper-', 'layout', 'skin');
+
+    .o-popup__title{
+      @include extend-array('popup-title-', 'layout', 'font');
+    }
+  }
+}
