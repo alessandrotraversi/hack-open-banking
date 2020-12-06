@@ -21,6 +21,11 @@
   br/
 
   //balance component
+
+  .u-row--left.sectionHeader
+    BaseButton.btn.c-btn--md-brand-filled change your profile
+    BaseButton.btn.c-btn--md-brand-stroked define your interests
+    BaseButton.btn.c-btn--md-brand-stroked set up artificial intelligence
   
   .u-row--center-distributed
     BaseCard(
@@ -103,4 +108,9 @@ export default class Products extends Vue {
 }
 </script>
 
-<style lang="scss" scoped></style>
+<style lang="scss" scoped>
+.btn{
+  min-width: 200px;
+  margin-right: 20px;
+}
+</style>

@@ -30,14 +30,13 @@
     :pageSubtitle="mainEntityProduct.productDescription"
   )
   
-  .u-row--center-distributed
-    SectionTitle.sectionHeader(text="Info product")
-    InfoSection
+  SectionTitle.sectionHeader(text="Info product")
+  InfoSection
 
-    SectionTitle.sectionHeader(text="History - annual profit")
-    TablesSection
+  SectionTitle.sectionHeader(text="History - annual profit")
+  TablesSection
 
-    SectionTitle.sectionHeader(text="Your own rules")    
+  SectionTitle.sectionHeader(text="Your own rules")    
 </template>
 
 <script lang="ts">

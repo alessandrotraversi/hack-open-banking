@@ -21,15 +21,19 @@
   br/
 
   //balance component
+
+  .u-row--left.sectionHeader
+    BaseButton.btn.c-btn--md-brand-filled Invest now
+    BaseButton.btn.c-btn--md-brand-stroked Withdraw money
+    BaseButton.btn.c-btn--md-brand-stroked Set your own rules
   
-  .u-row--center-distributed
-    SectionTitle.sectionHeader(text="Info product")
-    InfoSection
+  SectionTitle.sectionHeader(text="Info product")
+  InfoSection
 
-    SectionTitle.sectionHeader(text="History - annual profit")
-    TablesSection
+  SectionTitle.sectionHeader(text="History - annual profit")
+  TablesSection
 
-    SectionTitle.sectionHeader(text="Your own rules")
+  SectionTitle.sectionHeader(text="Your own rules")
 
 </template>
 
@@ -67,5 +71,10 @@ $m: 100px;
   margin-top: 150px;
   margin-left: $m;
   margin-right: $m;
+}
+
+.btn{
+  min-width: 200px;
+  margin-right: 20px;
 }
 </style>
