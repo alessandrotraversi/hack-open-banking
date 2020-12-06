@@ -2,7 +2,8 @@
 #nav
   MainHeader/
 
-router-view/
+.o-width--1450
+  router-view/
 </template>
 
 <script lang="ts">

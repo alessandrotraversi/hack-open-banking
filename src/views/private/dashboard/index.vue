@@ -2,6 +2,8 @@
 .home
   MainTitle(:pageTitle="pageTitle" :pageSubtitle="pageSubtitle")
 
+  SectionTitle(text="Recent products")
+
   img(alt="Vue logo" src="../../../assets/images/logo.png")/
   HelloWorld(msg="Welcome to Your Vue.js + TypeScript App")/
   
@@ -33,7 +35,8 @@ import componentMap from '@/components/components.map'; // @ is an alias to /src
     BaseSelect: componentMap.BaseSelect,
     BaseCard: componentMap.BaseCard,
     AppFeedback: componentMap.AppFeedback,
-    MainTitle: componentMap.MainTitle
+    MainTitle: componentMap.MainTitle,
+    SectionTitle: componentMap.SectionTitle,
   },
 })
 export default class Home extends Vue {

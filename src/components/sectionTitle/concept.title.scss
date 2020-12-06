@@ -1,0 +1,42 @@
+// * ========================================================================
+//   # CONCEPT -> Component - title section
+//   ======================================================================== */
+
+@import '../../assets/scss/settings/_MAP__';
+@import '../../assets/scss/tools/_MAP__';
+
+/*******************
+** === STYLES === **
+*******************/
+
+// TITLE SECTION LAYOUT
+$h1: 40px; $h2: 5px; $h3: 5px; $h4: 5px; $h5: 5px;
+$v1: 10px; $v2: 5px; $v3: 5px; $v4: 5px; $v5: 5px;
+$m1: 50px; $m2: 5px; $m3: 5px; $m4: 5px; $m5: 5px;
+%title-section-layout{
+  @include responsive-prop('padding-bottom', $v1, $v2, $v3, $v4, $v5);
+  @include responsive-prop('padding-left', $h1, $h2, $h3, $h4, $h5);
+  @include responsive-prop('margin-bottom', $m1, $m2, $m3, $m4, $m5);
+}
+
+// TITLE SECTION SKIN
+$c1: $color-brand-1;
+%title-section-skin{
+  border-bottom: 1px solid $c1;
+  color: $c1;
+}
+
+// TITLE SECTION FONT
+$f1: 24px; $f2: 5px; $f3: 5px; $f4: 5px; $f5: 5px;
+%title-section-font{
+  @include responsive-prop('font-size', $f1, $f2, $f3, $f4, $f5);
+}
+
+
+
+/*******************
+** === RENDER === **
+*******************/
+.c-title--section{
+  @include extend-array('title-section-', 'layout', 'skin', 'font');
+}
