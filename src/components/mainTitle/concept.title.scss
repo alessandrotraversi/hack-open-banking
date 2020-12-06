@@ -1,0 +1,51 @@
+// * ========================================================================
+//   # CONCEPT -> Component - main title
+//   ======================================================================== */
+
+@import '../../assets/scss/settings/_MAP__';
+@import '../../assets/scss/tools/_MAP__';
+
+/*******************
+** === STYLES === **
+*******************/
+
+// TITLE BIGGER
+// TITLE SKIN
+$c1: $color-brand-1;
+%title-bigger-skin{
+ color: $c1;
+}
+
+// TITLE FONT
+$f1: 38px; $f2: 5px; $f3: 5px; $f4: 5px; $f5: 5px;
+%title-bigger-font{
+  @include responsive-prop('font-size', $f1, $f2, $f3, $f4, $f5);
+}
+
+
+// SUBTITLE SMALLER
+// SUBTITLE LAYOUT
+$s1: 50px; $s2: 50px; $s3: 50px; $s4: 50px; $s5: 50px;
+%title-smaller-layout{
+  @include responsive-prop('margin-left', $s1, $s2, $s3, $s4, $s5);
+}
+
+// SUBTITLE FONT
+$f1: 18px; $f2: 5px; $f3: 5px; $f4: 5px; $f5: 5px;
+%title-smaller-font{
+  @include responsive-prop('font-size', $f1, $f2, $f3, $f4, $f5);
+}
+
+
+
+/*******************
+** === RENDER === **
+*******************/
+.c-title-wrapper{
+  .c-title{
+    @include extend-array('title-bigger-', 'skin', 'font');
+  }
+  .c-subtitle{
+    @include extend-array('title-smaller-', 'layout', 'font');
+  }
+}

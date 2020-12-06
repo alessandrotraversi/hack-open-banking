@@ -37,15 +37,16 @@ $c1: #fff; $c2: $dark-gray;
 
 // HEADER
 // CARD HEADER GENERIC LAYOUT
-$s1: 30px; $s2: 5px; $s3: 5px; $s4: 5px; $s5: 5px; $r: 3; $rr: 6;
+$ml1: 5px; $ml2: 5px; $ml3: 5px; $ml4: 5px; $ml5: 5px;
+$mb1: 5px; $mb2: 5px; $mb3: 5px; $mb4: 5px; $mb5: 5px;
 %card-header-layout{
   .u-row--middle-left{
-    @include responsive-prop('margin-left', $s1, $s2, $s3, $s4, $s5);
-    @include responsive-prop('margin-bottom', $s1/$rr, $s2/$rr, $s3/$rr, $s4/$rr, $s5/$rr);
+    @include responsive-prop('margin-left', $ml1, $ml2, $ml3, $ml4, $ml5);
+    @include responsive-prop('margin-bottom', $mb1, $mb2, $mb3, $mb4, $mb5);
 
     > * {
-      
-      @include responsive-prop('margin-right', $s1/$r, $s2/$r, $s3/$r, $s4/$r, $s5/$r);
+      $s1: 10px; $s2: 5px; $s3: 5px; $s4: 5px; $s5: 5px;
+      @include responsive-prop('margin-right', $s1, $s2, $s3, $s4, $s5);
 
       $h1: 20px; $h2: 5px; $h3: 5px; $h4: 5px; $h5: 5px;
       $v1: 5px; $v2: 5px; $v3: 5px; $v4: 5px; $v5: 5px;
@@ -132,7 +133,6 @@ $m1: 20px; $m2: 5px; $m3: 5px; $m4: 5px; $m5: 5px;
 /*******************
 ** === RENDER === **
 *******************/
-
 .c-card{
   @include extend-array('card-', 'layout', 'skin', 'shadow', 'rounded');
 

@@ -14,6 +14,7 @@ import BaseCard from './baseCard/BaseCard.vue'
 import AppFeedback from './appFeedback/AppFeedback.vue'
 
 import MainHeader from './mainHeader/MainHeader.vue'
+import MainTitle from './mainTitle/MainTitle.vue'
 
 const componentMap = {
   HelloWorld,
@@ -22,7 +23,8 @@ const componentMap = {
   BaseSelect,
   BaseCard,
   AppFeedback,
-  MainHeader
+  MainHeader,
+  MainTitle
 }
 
 export default componentMap

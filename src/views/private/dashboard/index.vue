@@ -1,5 +1,7 @@
 <template lang="pug">
 .home
+  MainTitle(:pageTitle="pageTitle" :pageSubtitle="pageSubtitle")
+
   img(alt="Vue logo" src="../../../assets/images/logo.png")/
   HelloWorld(msg="Welcome to Your Vue.js + TypeScript App")/
   
@@ -30,22 +32,26 @@ import componentMap from '@/components/components.map'; // @ is an alias to /src
     BaseButton: componentMap.BaseButton,
     BaseSelect: componentMap.BaseSelect,
     BaseCard: componentMap.BaseCard,
-    AppFeedback: componentMap.AppFeedback
+    AppFeedback: componentMap.AppFeedback,
+    MainTitle: componentMap.MainTitle
   },
 })
 export default class Home extends Vue {
- err = 'Errore generico'
+  pageTitle = 'Dashboard'
+  pageSubtitle = 'short subtitle or call to actions'
 
- optionList = [
-   {id:1, value: 'val1'},
-   {id:2, value: 'val2'},
-   {id:3, value: 'val3'}
- ]
+  err = 'Errore generico'
 
- notificationMsg = {
-   status: 1,
-   body: 'messaggio di feedback'
- }
+  optionList = [
+    {id:1, value: 'val1'},
+    {id:2, value: 'val2'},
+    {id:3, value: 'val3'}
+  ]
+
+  notificationMsg = {
+    status: 1,
+    body: 'messaggio di feedback'
+  }
 }
 </script>
 
