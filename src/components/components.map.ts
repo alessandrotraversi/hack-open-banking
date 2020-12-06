@@ -9,6 +9,7 @@ import HelloWorld from './start/HelloWorld.vue'
 import BaseInput from './baseInput/BaseInput.vue'
 import BaseSelect from './baseSelect/BaseSelect.vue'
 import BaseButton from './baseButton/BaseButton.vue'
+import BaseCard from './baseCard/BaseCard.vue'
 
 import AppFeedback from './appFeedback/AppFeedback.vue'
 
@@ -17,6 +18,7 @@ const componentMap = {
   BaseInput,
   BaseButton,
   BaseSelect,
+  BaseCard,
   AppFeedback
 }
 

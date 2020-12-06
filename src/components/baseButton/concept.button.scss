@@ -31,10 +31,18 @@ $f1: 12px; $f2: 12px; $f3: 12px; $f4: 12px; $f5: 12px;
 %btn-font-sm{
   @include responsive-prop('font-size', $f1, $f2, $f3, $f4, $f5);
 }
+$f1: 14px; $f2: 12px; $f3: 12px; $f4: 12px; $f5: 12px;
+%btn-font-md{
+  @include responsive-prop('font-size', $f1, $f2, $f3, $f4, $f5);
+}
 
 // SIZES DEFAULT
 $h1: 25px; $h2: 25px; $h3: 25px; $h4: 25px; $h5: 25px;
 %btn-default-sm{
+  @include responsive-prop('height', $h1, $h2, $h3, $h4, $h5);
+}
+$h1: 40px; $h2: 25px; $h3: 25px; $h4: 25px; $h5: 25px;
+%btn-default-md{
   @include responsive-prop('height', $h1, $h2, $h3, $h4, $h5);
 }
 
@@ -70,5 +78,12 @@ $c1: $color-brand-1; $c2: #fff;
   }
   &.c-btn--sm-brand-stroked{
     @include extend-array('btn-', 'shape-circle', 'regular-sm', 'font-sm', 'skin-stroked-brand', 'cursor')
+  }
+
+  &.c-btn--md-brand-filled{
+    @include extend-array('btn-', 'shape-default', 'default-md', 'font-md', 'skin-filled-brand', 'cursor', 'shadow')
+  }
+  &.c-btn--md-brand-stroked{
+    @include extend-array('btn-', 'shape-circle', 'default-md', 'font-md', 'skin-stroked-brand', 'cursor')
   }
 }

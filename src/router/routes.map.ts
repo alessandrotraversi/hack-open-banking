@@ -7,38 +7,18 @@ import viewsMap from '@/views/views.map';
 const routeMap: Array<RouteRecordRaw> = [
   {
     path: '/',
-    name: 'Home',
-    component: viewsMap.HomeStart,
-  },
-  {
-    path: '/dashboard',
     name: 'Dashboard',
     component: viewsMap.Dashboard,
   },
   {
-    path: '/financiero',
-    name: 'Financial',
-    component: viewsMap.Financial,
+    path: '/products/',
+    name: 'Products',
+    component: viewsMap.Product,
   },
   {
-    path: '/profile',
-    name: 'Profile',
-    component: viewsMap.Profile,
-  },
-  {
-    path: '/recomendações',
-    name: 'Suggestions',
-    component: viewsMap.Suggestions,
-  },
-  {
-    path: '/fundos',
-    name: 'Funds',
-    component: viewsMap.Funds,
-  },
-  {
-    path: '/info-fundo',
-    name: 'Fund',
-    component: viewsMap.Fund,
+    path: '/products/:id',
+    name: 'Product',
+    component: viewsMap.Products,
   },
   {
     path: '/minha-carteira',
@@ -46,9 +26,9 @@ const routeMap: Array<RouteRecordRaw> = [
     component: viewsMap.Wallet,
   },
   {
-    path: '/conta-corrente',
-    name: 'Account',
-    component: viewsMap.Account,
+    path: '/minha-carteira/investment/:id',
+    name: 'Investment',
+    component: viewsMap.Investment,
   }
 ]
 

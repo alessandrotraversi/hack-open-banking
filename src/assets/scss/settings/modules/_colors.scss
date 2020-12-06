@@ -3,7 +3,9 @@
 //   ======================================================================== */
 
 /* BRAND */
-$primary: #540000;
+$primary: #04004d;
+$secondary: #00d385;
+$tertiary: #9d98ec;
 
 /* GRAY */
 $light-gray: #ccc;
@@ -25,8 +27,8 @@ $status-hidden-2: #9e9e9e;
 
 /* NAMED */
 $color-brand-1: $primary;
-$color-brand-2: $primary;
-$color-brand-3: $primary;
+$color-brand-2: $secondary;
+$color-brand-3: $tertiary;
 $color-gray-lt: $light-gray;
 $color-gray-md: $medium-gray;
 $color-gray-dk: $dark-gray;

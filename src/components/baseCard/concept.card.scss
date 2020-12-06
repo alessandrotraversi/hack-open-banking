@@ -1,0 +1,148 @@
+// * ========================================================================
+//   # CONCEPT -> Component - base card
+//   ======================================================================== */
+
+@import '../../assets/scss/settings/_MAP__';
+@import '../../assets/scss/tools/_MAP__';
+
+/*******************
+** === STYLES === **
+*******************/
+
+// GENERIC
+// CARD GENERIC LAYOUT
+$w1: 700px; $w2: 5px; $w3: 5px; $w4: 5px; $w5: 5px; $r:3;
+$p1: 50px; $p2: 5px; $p3: 5px; $p4: 5px; $p5: 5px;
+%card-layout{
+  @include responsive-size-ratio($w1, $w2, $w3, $w4, $w5, $r);
+  @include responsive-prop('padding', $p1, $p2, $p3, $p4, $p5);
+}
+
+// CARD GENERIC SKIN
+$c1: #fff; $c2: $dark-gray;
+%card-skin{
+  background-color: $c1; color: $c2;
+}
+
+// CARD GENERIC SHADOW
+%card-shadow{
+  @include shadow(0px, 0px, 10px, 0px, rgba(0,0,0,0.3))
+}
+
+// CARD GENERIC ROUNDED
+%card-rounded{
+  @include border-radius(25px);
+}
+
+
+// HEADER
+// CARD HEADER GENERIC LAYOUT
+$s1: 30px; $s2: 5px; $s3: 5px; $s4: 5px; $s5: 5px; $r: 3; $rr: 6;
+%card-header-layout{
+  .u-row--middle-left{
+    @include responsive-prop('margin-left', $s1, $s2, $s3, $s4, $s5);
+    @include responsive-prop('margin-bottom', $s1/$rr, $s2/$rr, $s3/$rr, $s4/$rr, $s5/$rr);
+
+    > * {
+      
+      @include responsive-prop('margin-right', $s1/$r, $s2/$r, $s3/$r, $s4/$r, $s5/$r);
+
+      $h1: 20px; $h2: 5px; $h3: 5px; $h4: 5px; $h5: 5px;
+      $v1: 5px; $v2: 5px; $v3: 5px; $v4: 5px; $v5: 5px;
+      &.c-card-header__category{
+        @include responsive-prop('padding-top', $v1, $v2, $v3, $v4, $v5);
+        @include responsive-prop('padding-bottom', $v1, $v2, $v3, $v4, $v5);
+        @include responsive-prop('padding-left', $h1, $h2, $h3, $h4, $h5);
+        @include responsive-prop('padding-right', $h1, $h2, $h3, $h4, $h5);
+      }
+    }
+  }
+}
+
+// CARD HEADER GENERIC SKIN
+%card-header-skin{
+  $c1: $color-brand-3; $c2: #fff;
+  $s1: 20px; $s2: 5px; $s3: 5px; $s4: 5px; $s5: 5px;
+  .c-card-header__category{
+    background-color: $c1; color: $c2;
+    @include responsive-prop('border-radius', $s1, $s2, $s3, $s4, $s5);
+
+    text-decoration: none;
+    
+    &:hover {opacity: 0.8}
+  }
+
+  $c1: $color-brand-1;
+  .c-card-header__name{ color: $c1; }
+}
+
+// CARD HEADER GENERIC FONT
+%card-header-font{
+  $f1: 18px; $f2: 5px; $f3: 5px; $f4: 5px; $f5: 5px;
+  .c-card-header__company{
+    @include responsive-prop('font-size', $f1, $f2, $f3, $f4, $f5);
+  }
+
+  $f1: 10px; $f2: 5px; $f3: 5px; $f4: 5px; $f5: 5px;
+  .c-card-header__category{
+    @include responsive-prop('font-size', $f1, $f2, $f3, $f4, $f5);
+  }
+
+  $f1: 24px; $f2: 5px; $f3: 5px; $f4: 5px; $f5: 5px;
+  .c-card-header__name{
+    @include responsive-prop('font-size', $f1, $f2, $f3, $f4, $f5);
+  }
+}
+
+
+// BODY
+// CARD BODY GENERIC LAYOUT
+$p1: 20px; $p2: 5px; $p3: 5px; $p4: 5px; $p5: 5px;
+$m1: 20px; $m2: 5px; $m3: 5px; $m4: 5px; $m5: 5px;
+%card-body-layout{
+  @include responsive-prop('padding-top', $p1, $p2, $p3, $p4, $p5);
+  @include responsive-prop('padding-bottom', $p1, $p2, $p3, $p4, $p5);
+
+  .u-row--center-distributed {
+    @include responsive-prop('margin-top', $m1, $m2, $m3, $m4, $m5);
+    @include responsive-prop('margin-bottom', $m1, $m2, $m3, $m4, $m5);
+  }
+}
+
+// CARD BODY GENERIC FONT
+$f1: 18px; $f2: 5px; $f3: 5px; $f4: 5px; $f5: 5px;
+%card-body-font{  
+  .c-card__resume-item{
+    @include responsive-prop('font-size', $f1, $f2, $f3, $f4, $f5);
+  }
+}
+
+
+// FOOTER
+// CARD FOOTER GENERIC LAYOUT
+$m1: 20px; $m2: 5px; $m3: 5px; $m4: 5px; $m5: 5px;
+%card-footer-layout{ 
+  > * {
+    @include responsive-prop('margin-right', $m1, $m2, $m3, $m4, $m5);
+  }
+}
+
+
+
+/*******************
+** === RENDER === **
+*******************/
+
+.c-card{
+  @include extend-array('card-', 'layout', 'skin', 'shadow', 'rounded');
+
+  .c-card__header{
+    @include extend-array('card-header-', 'layout', 'skin', 'font');
+  }
+  .c-card__body{
+    @include extend-array('card-body-', 'layout', 'font');
+  }
+  .c-card__footer{
+    @include extend-array('card-footer-', 'layout');
+  }
+}
