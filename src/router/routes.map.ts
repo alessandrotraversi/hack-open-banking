@@ -11,14 +11,14 @@ const routeMap: Array<RouteRecordRaw> = [
     component: viewsMap.Dashboard,
   },
   {
-    path: '/products/',
+    path: '/products',
     name: 'Products',
-    component: viewsMap.Product,
+    component: viewsMap.Products,
   },
   {
     path: '/products/:id',
     name: 'Product',
-    component: viewsMap.Products,
+    component: viewsMap.Product,
   },
   {
     path: '/minha-carteira',

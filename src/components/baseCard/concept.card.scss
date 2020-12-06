@@ -40,7 +40,7 @@ $c1: #fff; $c2: $dark-gray;
 // HEADER
 // CARD HEADER GENERIC LAYOUT
 $ml1: 5px; $ml2: 5px; $ml3: 5px; $ml4: 5px; $ml5: 5px;
-$mb1: 5px; $mb2: 5px; $mb3: 5px; $mb4: 5px; $mb5: 5px;
+$mb1: 10px; $mb2: 5px; $mb3: 5px; $mb4: 5px; $mb5: 5px;
 %card-header-layout{
   .u-row--middle-left{
     @include responsive-prop('margin-left', $ml1, $ml2, $ml3, $ml4, $ml5);
@@ -123,10 +123,12 @@ $f1: 18px; $f2: 5px; $f3: 5px; $f4: 5px; $f5: 5px;
 
 // FOOTER
 // CARD FOOTER GENERIC LAYOUT
-$m1: 20px; $m2: 5px; $m3: 5px; $m4: 5px; $m5: 5px;
+$m1: 20px; $m2: 20px; $m3: 20px; $m4: 20px; $m5: 20px;
+$w1: 200px; $w2: 20px; $w3: 20px; $w4: 20px; $w5: 20px;
 %card-footer-layout{ 
   > * {
     @include responsive-prop('margin-right', $m1, $m2, $m3, $m4, $m5);
+    @include responsive-prop('min-width', $w1, $w2, $w3, $w4, $w5);
   }
 }
 

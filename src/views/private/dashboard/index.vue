@@ -1,25 +1,81 @@
 <template lang="pug">
-.home
+#home
   MainTitle(:pageTitle="pageTitle" :pageSubtitle="pageSubtitle")
 
-  SectionTitle(text="Recent products")
+  br/
+  br/
+  br/
+  br/
+  br/
+  hr/
+  br/
+  br/
+  br/
+  br/
+  br/
+  hr/
+  br/
+  br/
+  br/
+  br/
+  br/
 
-  img(alt="Vue logo" src="../../../assets/images/logo.png")/
-  HelloWorld(msg="Welcome to Your Vue.js + TypeScript App")/
+  //balance component
   
-  BaseButton.c-btn--sm-brand-filled Nuova azione
-  br/
-  BaseInput.custom(
-    label="Nome completo"
-    placeholder="nome cognome"
-    name="name"
-    :error="err"
-  )/
-  br/
-  BaseSelect.custom(:options="optionList" :error="err" name="selectasdfs" :value="optionList[1]")
-  br/
-  AppFeedback(:notification="notificationMsg")
-  BaseCard.testingCard()
+  .u-row--center-distributed
+    BaseCard(
+      :productCompany="mainEntityProduct.productCompany"
+      :productCategories="mainEntityProduct.productCategories"
+      :productName="mainEntityProduct.productName"
+      :productDetails="mainEntityProduct.productDetails"
+    )
+      BaseButton.c-btn--md-brand-stroked Show details
+      BaseButton.c-btn--md-brand-filled Save on wallet
+
+    BaseCard(
+      :productCompany="mainEntityProduct.productCompany"
+      :productCategories="mainEntityProduct.productCategories"
+      :productName="mainEntityProduct.productName"
+      :productDetails="mainEntityProduct.productDetails"
+    )
+      BaseButton.c-btn--md-brand-stroked Show details
+      BaseButton.c-btn--md-brand-filled Save on wallet
+
+    BaseCard(
+      :productCompany="mainEntityProduct.productCompany"
+      :productCategories="mainEntityProduct.productCategories"
+      :productName="mainEntityProduct.productName"
+      :productDetails="mainEntityProduct.productDetails"
+    )
+      BaseButton.c-btn--md-brand-stroked Show details
+      BaseButton.c-btn--md-brand-filled Save on wallet
+
+    BaseCard(
+      :productCompany="mainEntityProduct.productCompany"
+      :productCategories="mainEntityProduct.productCategories"
+      :productName="mainEntityProduct.productName"
+      :productDetails="mainEntityProduct.productDetails"
+    )
+      BaseButton.c-btn--md-brand-stroked Show details
+      BaseButton.c-btn--md-brand-filled Save on wallet
+
+    BaseCard(
+      :productCompany="mainEntityProduct.productCompany"
+      :productCategories="mainEntityProduct.productCategories"
+      :productName="mainEntityProduct.productName"
+      :productDetails="mainEntityProduct.productDetails"
+    )
+      BaseButton.c-btn--md-brand-stroked Show details
+      BaseButton.c-btn--md-brand-filled Save on wallet
+
+    BaseCard(
+      :productCompany="mainEntityProduct.productCompany"
+      :productCategories="mainEntityProduct.productCategories"
+      :productName="mainEntityProduct.productName"
+      :productDetails="mainEntityProduct.productDetails"
+    )
+      BaseButton.c-btn--md-brand-stroked Show details
+      BaseButton.c-btn--md-brand-filled Save on wallet
 </template>
 
 <script lang="ts">
@@ -29,38 +85,22 @@ import componentMap from '@/components/components.map'; // @ is an alias to /src
 
 @Options({
   components: {
-    HelloWorld: componentMap.HelloWorld,
-    BaseInput: componentMap.BaseInput,
     BaseButton: componentMap.BaseButton,
-    BaseSelect: componentMap.BaseSelect,
     BaseCard: componentMap.BaseCard,
-    AppFeedback: componentMap.AppFeedback,
     MainTitle: componentMap.MainTitle,
-    SectionTitle: componentMap.SectionTitle,
-  },
+  }
 })
-export default class Home extends Vue {
+export default class Dashboard extends Vue {
   pageTitle = 'Dashboard'
   pageSubtitle = 'short subtitle or call to actions'
 
-  err = 'Errore generico'
-
-  optionList = [
-    {id:1, value: 'val1'},
-    {id:2, value: 'val2'},
-    {id:3, value: 'val3'}
-  ]
-
-  notificationMsg = {
-    status: 1,
-    body: 'messaggio di feedback'
+  mainEntityProduct = {
+    productCompany: 'BNY Mellon Banco S.A.',
+    productCategories: ['Multiestratégia', 'Multimercado'],
+    productName: 'BNY Mellon Serviços Financeiros DTVM S.A.',
+    productDetails: ['0.07%', '0.07%', '0.07%', 'CDI', 'D+0', '3000R$']
   }
 }
 </script>
 
-<style lang="scss" scoped>
-.custom{
-  width: 250px;
-}
-.testingCard{margin: 100px;}
-</style>
+<style lang="scss" scoped></style>
