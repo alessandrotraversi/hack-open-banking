@@ -2,26 +2,6 @@
 #products
   MainTitle(:pageTitle="pageTitle" :pageSubtitle="pageSubtitle")
 
-  br/
-  br/
-  br/
-  br/
-  br/
-  hr/
-  br/
-  br/
-  br/
-  br/
-  br/
-  hr/
-  br/
-  br/
-  br/
-  br/
-  br/
-
-  //balance component
-
   .u-row--left.sectionHeader
     BaseButton.btn.c-btn--md-brand-filled change your profile
     BaseButton.btn.c-btn--md-brand-stroked define your interests
@@ -112,5 +92,9 @@ export default class Products extends Vue {
 .btn{
   min-width: 200px;
   margin-right: 20px;
+}
+
+.sectionHeader{
+  margin-bottom: 150px;
 }
 </style>

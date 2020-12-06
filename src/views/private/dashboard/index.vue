@@ -2,26 +2,8 @@
 #dashboard
   MainTitle(:pageTitle="pageTitle" :pageSubtitle="pageSubtitle")
 
-  br/
-  br/
-  br/
-  br/
-  br/
-  hr/
-  br/
-  br/
-  br/
-  br/
-  br/
-  hr/
-  br/
-  br/
-  br/
-  br/
-  br/
+  UserBalance
 
-  //balance component
-  
   .u-row--center-distributed
     SectionTitle.sectionHeader(text="Recent products")
 
@@ -91,7 +73,8 @@ import componentMap from '@/components/components.map'; // @ is an alias to /src
     BaseButton: componentMap.BaseButton,
     BaseCard: componentMap.BaseCard,
     MainTitle: componentMap.MainTitle,
-    SectionTitle: componentMap.SectionTitle
+    SectionTitle: componentMap.SectionTitle,
+    UserBalance: componentMap.UserBalance
   }
 })
 export default class Dashboard extends Vue {

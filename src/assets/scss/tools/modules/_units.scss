@@ -60,6 +60,6 @@
   @if unit($target) != 'px' { @warn $errorMessage; }
   
   // Return
-  $vw-context: $bp-lg * 0.01;
+  $vw-context: 1980 * 0.01;
   @return ($target / $vw-context) * 1vw;
 }

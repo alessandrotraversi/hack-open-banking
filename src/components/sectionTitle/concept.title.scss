@@ -13,7 +13,9 @@
 $h1: 40px; $h2: 5px; $h3: 5px; $h4: 5px; $h5: 5px;
 $v1: 10px; $v2: 5px; $v3: 5px; $v4: 5px; $v5: 5px;
 $m1: 50px; $m2: 5px; $m3: 5px; $m4: 5px; $m5: 5px;
+$w1: 700px; $w2: 700px; $w3: 700px; $w4: 700px; $w5: 700px;
 %title-section-layout{
+  @include responsive-prop('width', $w1, $w2, $w3, $w4, $w5);
   @include responsive-prop('padding-bottom', $v1, $v2, $v3, $v4, $v5);
   @include responsive-prop('padding-left', $h1, $h2, $h3, $h4, $h5);
   @include responsive-prop('margin-bottom', $m1, $m2, $m3, $m4, $m5);

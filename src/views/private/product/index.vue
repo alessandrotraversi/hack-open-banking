@@ -5,25 +5,8 @@
     :pageSubtitle="pageSubtitle"
   )  
 
-  br/
-  br/
-  br/
-  br/
-  br/
-  hr/
-  br/
-  br/
-  br/
-  br/
-  br/
-  hr/
-  br/
-  br/
-  br/
-  br/
-  br/
-
-  //balance component
+  .u-row--left.actions
+    BaseButton.btn.c-btn--md-brand-filled add to wallet
 
   MainTitle(
     :pageTitle="mainEntityProduct.productName"
@@ -69,10 +52,22 @@ export default class Dashboard extends Vue {
 
 <style lang="scss" scoped>
 $m: 100px;
-.sectionHeader{
+.sectionHeader, .actions{
   width: 100%;
-  margin-top: 150px;
   margin-left: $m;
   margin-right: $m;
+}
+
+.sectionHeader{
+  margin-top: 150px;
+}
+.actions{
+  margin-top: 50px;
+  margin-bottom: 100px;
+}
+
+.btn{
+  min-width: 200px;
+  margin-right: 20px;
 }
 </style>

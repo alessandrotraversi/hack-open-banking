@@ -75,7 +75,6 @@ table.c-product__tables
     td.c-product-table__col +11.11
     td.c-product-table__col +11.11
     th.c-product-table__header +22.11
-  </table>     
 
 </template>
 

@@ -1,0 +1,69 @@
+// * ========================================================================
+//   # CONCEPT -> Component - balance
+//   ======================================================================== */
+
+@import '../../assets/scss/settings/_MAP__';
+@import '../../assets/scss/tools/_MAP__';
+
+/*******************
+** === STYLES === **
+*******************/
+
+// BALANCE LAYOUT
+$m1: 50px; $m2: 50px; $m3: 50px; $m4: 50px; $m5: 50px;
+%balance-layout{
+  @include responsive-prop('margin-top', $m1, $m2, $m3, $m4, $m5);
+}
+
+// BALANCE HEADER LAYOUT
+$m1: 50px; $m2: 50px; $m3: 50px; $m4: 50px; $m5: 50px;
+%balance-header-layout{
+  @include responsive-prop('margin-bottom', $m1, $m2, $m3, $m4, $m5);
+}
+
+// BALANCE HEADER FONT
+%balance-header-font{
+  $f1: 24px; $f2: 24px; $f3: 24px; $f4: 24px; $f5: 24px;
+  .c-balance__total{
+    @include responsive-prop('font-size', $f1, $f2, $f3, $f4, $f5);
+  }
+  $f1: 16px; $f2: 16px; $f3: 16px; $f4: 16px; $f5: 16px;
+  .c-balance__advice{
+    @include responsive-prop('font-size', $f1, $f2, $f3, $f4, $f5);
+  }  
+}
+
+// BALANCE BODY LAYOUT
+$h1: 200px; $h2: 200px; $h3: 200px; $h4: 200px; $h5: 200px;
+%balance-body-layout{
+  @include responsive-prop('height', $h1, $h2, $h3, $h4, $h5);
+  border: 1px solid #000; //TODO: temp
+}
+
+// BALANCE CHART LAYOUT
+%balance-chart-layout{
+  width: 100%
+}
+
+
+
+
+
+/*******************
+** === RENDER === **
+*******************/
+.c-balance{
+  @include extend-array('balance-', 'layout');
+
+  .c-balance__header{
+    @include extend-array('balance-header-', 'layout', 'font');
+  }
+
+  .c-balance__body{
+    @include extend-array('balance-body-', 'layout');
+
+    .c-balance__chart-wrapper{
+      @include extend-array('balance-chart-', 'layout');
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "account": {
+    "cashAccountType": "",
+    "currency": "GBP",
+    "name": "Bills",
+    "product": "",
+    "resourceId": "5fcd03edb01ef2001da27166"
+  },
+  "balances": [
+    {
+      "balanceAmount": {
+        "amount": 2018.57,
+        "currency": "GBP"
+      },
+      "balanceType": "interimAvailable",
+      "lastChangeDateTime": "2017-04-05T10:43:07Z",
+      "referenceDate": "2017-04-05"
+    }
+  ]
+}
+
+
+A do transactions é essa:
+
+
+
+{
+  "account": {
+    "cashAccountType": "",
+    "currency": "GBP",
+    "name": "Bills",
+    "product": "",
+    "resourceId": "5fcd03edb01ef2001da27166"
+  },
+  "balances": [
+    {
+      "balanceAmount": {
+        "amount": 2018.57,
+        "currency": "GBP"
+      },
+      "balanceType": "interimAvailable",
+      "lastChangeDateTime": "2017-04-05T10:43:07Z",
+      "referenceDate": "2017-04-05"
+    }
+  ],
+  "transactions": {
+    "booked": [
+      {
+        "bookingDate": "2017-04-05",
+        "debtorAccount": {},
+        "remittanceInformationUnstructured": "Cash from Aubrey",
+        "transactionAmount": {
+          "amount": 10,
+          "currency": "GBP"
+        },
+        "transactionId": "5fcd03edb01ef2001da2716a",
+        "valueDate": "2017-04-05"
+      }
+    ],
+    "pending": [
+      {
+        "bookingDate": "2020-12-06",
+        "creditorAccount": {},
+        "remittanceInformationUnstructured": "Paid the gas bill",
+        "transactionAmount": {
+          "amount": 63.61,
+          "currency": "GBP"
+        },
+        "transactionId": "5fcd0417b01ef2001da2717f",
+        "valueDate": "2020-12-06"
+      },
+      {
+        "bookingDate": "2020-12-06",
+        "creditorAccount": {},
+        "remittanceInformationUnstructured": "Paid the gas bill",
+        "transactionAmount": {
+          "amount": 93.42,
+          "currency": "GBP"
+        },
+        "transactionId": "5fcd0414b01ef2001da2717d",
+        "valueDate": "2020-12-06"
+      },
+      {
+        "bookingDate": "2020-12-06",
+        "creditorAccount": {},
+        "remittanceInformationUnstructured": "Paid the gas bill",
+        "transactionAmount": {
+          "amount": 54.4,
+          "currency": "GBP"
+        },
+        "transactionId": "5fcd0411b01ef2001da2717b",
+        "valueDate": "2020-12-06"
+      }
+    ]
+  }
+}

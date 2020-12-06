@@ -2,25 +2,7 @@
 #wallet
   MainTitle(:pageTitle="pageTitle" :pageSubtitle="pageSubtitle")
 
-  br/
-  br/
-  br/
-  br/
-  br/
-  hr/
-  br/
-  br/
-  br/
-  br/
-  br/
-  hr/
-  br/
-  br/
-  br/
-  br/
-  br/
-
-  //balance component
+  UserBalance
   
   .u-row--center-distributed
     BaseCard(
@@ -82,6 +64,7 @@ import componentMap from '@/components/components.map'; // @ is an alias to /src
     BaseButton: componentMap.BaseButton,
     BaseCard: componentMap.BaseCard,
     MainTitle: componentMap.MainTitle,
+    UserBalance: componentMap.UserBalance
   }
 })
 export default class Wallet extends Vue {

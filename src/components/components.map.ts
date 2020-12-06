@@ -7,6 +7,7 @@ import BaseInput from './baseInput/BaseInput.vue'
 import BaseSelect from './baseSelect/BaseSelect.vue'
 import BaseButton from './baseButton/BaseButton.vue'
 import BaseCard from './baseCard/BaseCard.vue'
+import LineChart from './lineChart/LineChart.vue'
 
 import AppFeedback from './appFeedback/AppFeedback.vue'
 
@@ -17,6 +18,7 @@ import SectionTitle from './sectionTitle/SectionTitle.vue'
 
 import InfoSection from './product/InfoSection.vue'
 import TablesSection from './product/TablesSection.vue'
+import UserBalance from './userBalance/UserBalance.vue'
 
 const componentMap = {
   BaseInput,
@@ -28,7 +30,9 @@ const componentMap = {
   MainTitle,
   SectionTitle,
   InfoSection,
-  TablesSection
+  TablesSection,
+  UserBalance,
+  LineChart
 }
 
 export default componentMap

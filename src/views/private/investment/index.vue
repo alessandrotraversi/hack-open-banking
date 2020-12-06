@@ -2,25 +2,7 @@
 #investment
   MainTitle(:pageTitle="pageTitle" :pageSubtitle="pageSubtitle")
 
-  br/
-  br/
-  br/
-  br/
-  br/
-  hr/
-  br/
-  br/
-  br/
-  br/
-  br/
-  hr/
-  br/
-  br/
-  br/
-  br/
-  br/
-
-  //balance component
+  UserBalance
 
   .u-row--left.sectionHeader
     BaseButton.btn.c-btn--md-brand-filled Invest now
@@ -48,7 +30,8 @@ import componentMap from '@/components/components.map'; // @ is an alias to /src
     MainTitle: componentMap.MainTitle,
     SectionTitle: componentMap.SectionTitle,
     InfoSection: componentMap.InfoSection,
-    TablesSection: componentMap.TablesSection
+    TablesSection: componentMap.TablesSection,
+    UserBalance: componentMap.UserBalance
   }
 })
 export default class Dashboard extends Vue {
