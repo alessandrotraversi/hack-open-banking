@@ -13,9 +13,11 @@
 // CARD GENERIC LAYOUT
 $w1: 700px; $w2: 5px; $w3: 5px; $w4: 5px; $w5: 5px; $r:3;
 $p1: 50px; $p2: 5px; $p3: 5px; $p4: 5px; $p5: 5px;
+$mb1: 40px; $mb2: 5px; $mb3: 5px; $mb4: 5px; $mb5: 5px;
 %card-layout{
   @include responsive-size-ratio($w1, $w2, $w3, $w4, $w5, $r);
   @include responsive-prop('padding', $p1, $p2, $p3, $p4, $p5);
+  @include responsive-prop('margin-bottom', $mb1, $mb2, $mb3, $mb4, $mb5);
 }
 
 // CARD GENERIC SKIN

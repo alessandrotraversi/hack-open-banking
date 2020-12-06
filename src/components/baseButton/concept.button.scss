@@ -84,6 +84,6 @@ $c1: $color-brand-1; $c2: #fff;
     @include extend-array('btn-', 'shape-default', 'default-md', 'font-md', 'skin-filled-brand', 'cursor', 'shadow')
   }
   &.c-btn--md-brand-stroked{
-    @include extend-array('btn-', 'shape-circle', 'default-md', 'font-md', 'skin-stroked-brand', 'cursor')
+    @include extend-array('btn-', 'shape-default', 'default-md', 'font-md', 'skin-stroked-brand', 'cursor')
   }
 }
