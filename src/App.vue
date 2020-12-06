@@ -1,11 +1,22 @@
 <template lang="pug">
 #nav
-  router-link(to="/") Home
-  | <span></span> | <span></span>
-  router-link(to="/about") About
+  MainHeader/
 
 router-view/
 </template>
+
+<script lang="ts">
+import { Options, Vue } from 'vue-class-component';
+import componentMap from '@/components/components.map'; // @ is an alias to /src
+
+
+@Options({
+  components: {
+    MainHeader: componentMap.MainHeader,
+  },
+})
+export default class Main extends Vue {}
+</script>
 
 <style lang="scss">
 #app {

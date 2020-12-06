@@ -1,0 +1,86 @@
+// * ========================================================================
+//   # CONCEPT -> Component - main header
+//   ======================================================================== */
+
+@import '../../assets/scss/settings/_MAP__';
+@import '../../assets/scss/tools/_MAP__';
+
+/*******************
+** === STYLES === **
+*******************/
+
+// GENERIC
+// HEADER GENERIC LAYOUT
+$h1: 100px; $h2: 5px; $h3: 5px; $h4: 5px; $h5: 5px;
+$v1: 50px; $v2: 5px; $v3: 5px; $v4: 5px; $v5: 5px;
+%header-layout{
+  @include responsive-prop('padding-top', $v1, $v2, $v3, $v4, $v5);
+  @include responsive-prop('padding-bottom', $v1, $v2, $v3, $v4, $v5);
+  @include responsive-prop('padding-left', $h1, $h2, $h3, $h4, $h5);
+  @include responsive-prop('padding-right', $h1, $h2, $h3, $h4, $h5);
+}
+
+
+// LOGO
+// HEADER LOGO LAYOUT
+$s1: 200px; $s2: 300px; $s3: 300px; $s4: 300px; $s5: 300px;
+%header-logo-layout{
+  @include responsive-size-ratio($s1, $s2, $s3, $s4, $s5, $lize);
+  max-height: 77px;
+  border: 1px solid #000000;
+}
+
+// NAV
+// HEADER NAV LAYOUT
+$m1: 40px; $m2: 20px; $m3: 20px; $m4: 20px; $m5: 20px;
+%header-nav-layout{
+
+  .c-header__link, .c-header__link--evidence{
+    @include responsive-prop('margin-left', $m1, $m2, $m3, $m4, $m5);
+  }
+
+  .c-header__link--evidence{
+    $h1: 40px; $h2: 30px; $h3: 30px; $h4: 30px; $h5: 30px;
+    $v1: 10px; $v2: 5px; $v3: 5px; $v4: 5px; $v5: 5px;
+    $r1: 10px; $r2: 5px; $r3: 5px; $r4: 5px; $r5: 5px;
+    @include responsive-prop('padding-top', $v1, $v2, $v3, $v4, $v5);
+    @include responsive-prop('padding-bottom', $v1, $v2, $v3, $v4, $v5);
+    @include responsive-prop('padding-left', $h1, $h2, $h3, $h4, $h5);
+    @include responsive-prop('padding-right', $h1, $h2, $h3, $h4, $h5);
+    @include responsive-prop('border-radius', $r1, $r2, $r3, $r4, $r5);
+  }
+}
+
+// HEADER NAV SKIN
+%header-nav-skin{
+  $c1: $color-brand-2; $c2: #fff;
+  .c-header__link--evidence{
+    background-color: $c1; color: $c2 !important;
+    text-decoration: none;
+
+    &:hover { opacity: 0.7;}
+  }
+}
+
+// HEADER NAV FONT
+$f1: 18px; $f2: 5px; $f3: 5px; $f4: 5px; $f5: 5px;
+%header-nav-font{
+  .c-header__link, .c-header__link--evidence{
+    @include responsive-prop('font-size', $f1, $f2, $f3, $f4, $f5);
+  }
+}
+
+
+/*******************
+** === RENDER === **
+*******************/
+.c-header{
+  @include extend-array('header-', 'layout');
+
+  .c-header__logo{
+    @include extend-array('header-logo-', 'layout');
+  }
+  .c-header__nav{
+    @include extend-array('header-nav-', 'layout', 'skin', 'font');
+  }
+}

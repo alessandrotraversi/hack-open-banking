@@ -13,13 +13,16 @@ import BaseCard from './baseCard/BaseCard.vue'
 
 import AppFeedback from './appFeedback/AppFeedback.vue'
 
+import MainHeader from './mainHeader/MainHeader.vue'
+
 const componentMap = {
   HelloWorld,
   BaseInput,
   BaseButton,
   BaseSelect,
   BaseCard,
-  AppFeedback
+  AppFeedback,
+  MainHeader
 }
 
 export default componentMap
