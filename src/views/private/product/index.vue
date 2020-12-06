@@ -36,6 +36,8 @@
 
     SectionTitle.sectionHeader(text="History - annual profit")
     TablesSection
+
+    SectionTitle.sectionHeader(text="Your own rules")    
 </template>
 
 <script lang="ts">

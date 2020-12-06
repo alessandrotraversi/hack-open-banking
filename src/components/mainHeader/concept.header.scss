@@ -23,11 +23,9 @@ $v1: 50px; $v2: 5px; $v3: 5px; $v4: 5px; $v5: 5px;
 
 // LOGO
 // HEADER LOGO LAYOUT
-$s1: 200px; $s2: 300px; $s3: 300px; $s4: 300px; $s5: 300px;
+$s1: 150px; $s2: 300px; $s3: 300px; $s4: 300px; $s5: 300px;
 %header-logo-layout{
   @include responsive-size-ratio($s1, $s2, $s3, $s4, $s5, $lize);
-  max-height: 77px; //TODO: temp
-  border: 1px solid #000000; //TODO: temp
 }
 
 // NAV
