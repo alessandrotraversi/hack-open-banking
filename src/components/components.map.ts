@@ -2,9 +2,6 @@
 ** COMPONENTS MAP
 */
 
-// START
-import HelloWorld from './start/HelloWorld.vue'
-
 // SHARED
 import BaseInput from './baseInput/BaseInput.vue'
 import BaseSelect from './baseSelect/BaseSelect.vue'
@@ -18,8 +15,10 @@ import MainTitle from './mainTitle/MainTitle.vue'
 
 import SectionTitle from './sectionTitle/SectionTitle.vue'
 
+import InfoSection from './product/InfoSection.vue'
+import TablesSection from './product/TablesSection.vue'
+
 const componentMap = {
-  HelloWorld,
   BaseInput,
   BaseButton,
   BaseSelect,
@@ -27,7 +26,9 @@ const componentMap = {
   AppFeedback,
   MainHeader,
   MainTitle,
-  SectionTitle
+  SectionTitle,
+  InfoSection,
+  TablesSection
 }
 
 export default componentMap

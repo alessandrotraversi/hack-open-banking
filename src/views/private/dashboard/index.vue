@@ -1,5 +1,5 @@
 <template lang="pug">
-#home
+#dashboard
   MainTitle(:pageTitle="pageTitle" :pageSubtitle="pageSubtitle")
 
   br/
@@ -23,14 +23,7 @@
   //balance component
   
   .u-row--center-distributed
-    BaseCard(
-      :productCompany="mainEntityProduct.productCompany"
-      :productCategories="mainEntityProduct.productCategories"
-      :productName="mainEntityProduct.productName"
-      :productDetails="mainEntityProduct.productDetails"
-    )
-      BaseButton.c-btn--md-brand-stroked Show details
-      BaseButton.c-btn--md-brand-filled Save on wallet
+    SectionTitle.sectionHeader(text="Recent products")
 
     BaseCard(
       :productCompany="mainEntityProduct.productCompany"
@@ -41,6 +34,16 @@
       BaseButton.c-btn--md-brand-stroked Show details
       BaseButton.c-btn--md-brand-filled Save on wallet
 
+    BaseCard(
+      :productCompany="mainEntityProduct.productCompany"
+      :productCategories="mainEntityProduct.productCategories"
+      :productName="mainEntityProduct.productName"
+      :productDetails="mainEntityProduct.productDetails"
+    )
+      BaseButton.c-btn--md-brand-stroked Show details
+      BaseButton.c-btn--md-brand-filled Save on wallet
+
+    SectionTitle.sectionHeader(text="Recommended products")
     BaseCard(
       :productCompany="mainEntityProduct.productCompany"
       :productCategories="mainEntityProduct.productCategories"
@@ -88,6 +91,7 @@ import componentMap from '@/components/components.map'; // @ is an alias to /src
     BaseButton: componentMap.BaseButton,
     BaseCard: componentMap.BaseCard,
     MainTitle: componentMap.MainTitle,
+    SectionTitle: componentMap.SectionTitle
   }
 })
 export default class Dashboard extends Vue {
@@ -103,4 +107,12 @@ export default class Dashboard extends Vue {
 }
 </script>
 
-<style lang="scss" scoped></style>
+<style lang="scss" scoped>
+$m: 100px;
+.sectionHeader{
+  width: 100%;
+  margin-top: 150px;
+  margin-left: $m;
+  margin-right: $m;
+}
+</style>

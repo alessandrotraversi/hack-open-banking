@@ -1,5 +1,5 @@
 <template lang="pug">
-#home
+#wallet
   MainTitle(:pageTitle="pageTitle" :pageSubtitle="pageSubtitle")
 
   br/

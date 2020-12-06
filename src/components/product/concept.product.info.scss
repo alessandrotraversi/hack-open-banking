@@ -1,0 +1,45 @@
+// * ========================================================================
+//   # CONCEPT -> Component - product info
+//   ======================================================================== */
+
+@import '../../assets/scss/settings/_MAP__';
+@import '../../assets/scss/tools/_MAP__';
+
+/*******************
+** === STYLES === **
+*******************/
+
+// PRODUCT INFO LAYOUT
+$m1: 50px; $m2: 5px; $m3: 5px; $m4: 5px; $m5: 5px;
+%product-info-layout{
+  min-width: 100%;
+
+  > .u-row--middle-left, .u-row--center-distributed{
+    min-width: 100%;
+    @include responsive-prop('margin-bottom', $m1, $m2, $m3, $m4, $m5);
+  }
+
+  $m1: 50px; $m2: 50px; $m3: 50px; $m4: 50px; $m5: 50px;
+  .c-product-info__group{
+    @include responsive-prop('margin-right', $m1, $m2, $m3, $m4, $m5);
+
+    .c-product-info__link{
+      $m1: 20px; $m2: 20px; $m3: 20px; $m4: 20px; $m5: 20px;
+      @include responsive-prop('margin-right', $m1, $m2, $m3, $m4, $m5);
+    }
+  }
+}
+
+// PRODUCT INFO font
+$f1: 20px; $f2: 5px; $f3: 5px; $f4: 5px; $f5: 5px;
+%product-info-font{
+  @include responsive-prop('font-size', $f1, $f2, $f3, $f4, $f5);
+}
+
+
+/*******************
+** === RENDER === **
+*******************/
+.c-product__info{
+  @include extend-array('product-info-', 'layout', 'font');
+}

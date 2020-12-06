@@ -25,15 +25,18 @@ $f1: 38px; $f2: 5px; $f3: 5px; $f4: 5px; $f5: 5px;
 
 // SUBTITLE SMALLER
 // SUBTITLE LAYOUT
+$w1: 1000px; $w2: 1200px; $w3: 1200px; $w4: 1200px; $w5: 1200px;
 $s1: 50px; $s2: 50px; $s3: 50px; $s4: 50px; $s5: 50px;
 %title-smaller-layout{
+  @include responsive-prop('width', $w1, $w2, $w3, $w4, $w5);
   @include responsive-prop('margin-left', $s1, $s2, $s3, $s4, $s5);
 }
 
 // SUBTITLE FONT
-$f1: 18px; $f2: 5px; $f3: 5px; $f4: 5px; $f5: 5px;
+$f1: 18px; $f2: 5px; $f3: 5px; $f4: 5px; $f5: 5px; $lh: 1.8;
 %title-smaller-font{
   @include responsive-prop('font-size', $f1, $f2, $f3, $f4, $f5);
+  @include responsive-prop('line-height', $f1*$lh, $f2*$lh, $f3*$lh, $f4*$lh, $f5*$lh);
 }
 
 
