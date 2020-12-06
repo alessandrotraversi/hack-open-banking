@@ -29,6 +29,11 @@ const routeMap: Array<RouteRecordRaw> = [
     path: '/minha-carteira/investmento/:id',
     name: 'Investment',
     component: viewsMap.Investment,
+  },
+  {
+    path: '/login',
+    name: 'Login',
+    component: viewsMap.Login,
   }
 ]
 

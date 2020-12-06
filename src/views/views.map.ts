@@ -3,6 +3,7 @@
 */
 
 // PUBLIC
+import Login from './public/login/index.vue';
 
 // PRIVATE
 import Dashboard from './private/dashboard/index.vue'
@@ -13,6 +14,7 @@ import Wallet from './private/wallet/index.vue'
 
 const viewsMap = {
   // PUBLIC
+  Login,
 
   // PRIVATE
   Dashboard,
