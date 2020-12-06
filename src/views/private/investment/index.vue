@@ -24,8 +24,12 @@
   
   .u-row--center-distributed
     SectionTitle.sectionHeader(text="Info product")
+    InfoSection
 
     SectionTitle.sectionHeader(text="History - annual profit")
+    TablesSection
+
+    SectionTitle.sectionHeader(text="Your own rules")
 
 </template>
 
@@ -38,7 +42,9 @@ import componentMap from '@/components/components.map'; // @ is an alias to /src
   components: {
     BaseButton: componentMap.BaseButton,
     MainTitle: componentMap.MainTitle,
-    SectionTitle: componentMap.SectionTitle
+    SectionTitle: componentMap.SectionTitle,
+    InfoSection: componentMap.InfoSection,
+    TablesSection: componentMap.TablesSection
   }
 })
 export default class Dashboard extends Vue {
