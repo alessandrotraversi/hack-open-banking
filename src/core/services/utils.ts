@@ -1,8 +1,8 @@
 import {ErrorInterface} from '../models/errorModels'
 import {ResponseInterface} from '../models/responseModels'
 
-function statusMessage (status:number):string {
-  let message:string = ''
+function statusMessage (status: number): string {
+  let message = ''
   switch (status) {
     case 200:
       message = 'All done. Request successfully executed'
@@ -29,7 +29,7 @@ function statusMessage (status:number):string {
   return message
 }
 
-function responseWrapper (data: object, code: number, message: string | null):ResponseInterface {
+function responseWrapper (data: object, code: number, message: string | null): ResponseInterface {
   const responseObj: ResponseInterface = {
     data: data,
     statusCode: code,
@@ -43,7 +43,7 @@ function responseWrapper (data: object, code: number, message: string | null):Re
   return responseObj
 }
 
-function errorWrapper (code: number, message: string | null):ErrorInterface {
+function errorWrapper (code: number, message: string | null): ErrorInterface {
   const errorObj: ErrorInterface = {
     statusCode: code,
     message: statusMessage(code)

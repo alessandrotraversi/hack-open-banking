@@ -1,54 +1,6 @@
-import api from './api'
-import securityService from './securityService'
-
+import axios from 'axios'
 import utilsService from './utils'
-import $store from '../../store/index'
-
-import { AuthinputDataInterface } from '../models/authModels'
-
-
-let BEARER: string = ''
-let isAuth: boolean = false
-
-/**
-   ******************************
-   * @API
-   ******************************
-*/
-async function makeLogin (data:AuthinputDataInterface) {
-  try {
-    const fingerprint = await securityService()
-    const response = await api.post(`${process.env.API_BASE_URL}/auth/login`,
-      { data, fingerprint },
-      { withCredentials: true })
-    const token = response.data.data.accessToken
-
-    _setAuthData(token)
-    const message = `Login success`
-
-    utilsService.responseWrapper(response.data.data, response.status, message)
-  } catch (error) {
-    const message = `Login fail`
-
-    utilsService.errorWrapper(error.response.statusCode, message)
-  }
-}
-
-async function makeLogout () {
-  try {
-    const response = await api.post('auth/logout', {}, { withCredentials: true })
-    _resetAuthData()
-    //TODO: understand how redirect programaticaly from here
-    //this.$router.push({ name: 'login' }).catch(() => {}) 
-    const message = `Logout success`
-
-    utilsService.responseWrapper(response.data.data, response.status, message)
-  } catch (error) {
-    const message = `Logout fail`
-
-    utilsService.errorWrapper(error.response.statusCode, message)
-  }
-}
+import authConfig from '@/core/config/_api.auth'
 
 /**
    ******************************
@@ -57,46 +9,51 @@ async function makeLogout () {
 */
 
 function getBearer () {
-  return BEARER
+  const token = window.localStorage.getItem('lyze-token');
+  return token
 }
 
-function setBearer (accessToken:string) {
-  BEARER = `Bearer ${accessToken}`
+function setBearer (accessToken: string) {
+  const token = `Bearer ${accessToken}`
+  window.localStorage.setItem("lyze-token", token);
 }
 
-function getIsAuth () {
-  return isAuth
-}
-
-function setIsAuth (val:boolean) {
-  isAuth = val
+function destroyBearer () {
+  window.localStorage.removeItem("lyze-token");
 }
 
 /**
- ******************************
- * @private_methods
- ******************************
- */
+   ******************************
+   * @API
+   ******************************
+*/
+async function makeLogin () {
+  try {
+    const config = { headers: authConfig.headers };
 
-function _resetAuthData () {
-  // reset userData in store
-  $store.commit('user/SET_CURRENT_USER', {})
+    const params = new URLSearchParams();
+    params.append("grant_type", "client_credentials");
 
-  // reset tokens
-  setBearer('')
-  setIsAuth(false)
+    const { data } = await axios.post(authConfig.authUri, params, config);
+
+    const token = data.access_token
+
+    await setBearer(token)
+
+    const message = `Login success`
+
+    utilsService.responseWrapper({}, 200, message)
+  } catch (error) {
+    const message = `Login fail`
+
+    utilsService.errorWrapper(error.response.statusCode, message)
+  }
 }
 
-function _setAuthData (accessToken:string) {
-  setBearer(accessToken)
-  setIsAuth(true)
-}
 
 export default {
   makeLogin,
-  makeLogout,
   getBearer,
   setBearer,
-  getIsAuth,
-  setIsAuth
+  destroyBearer
 }

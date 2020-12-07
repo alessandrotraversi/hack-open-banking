@@ -5,6 +5,14 @@ import viewsMap from '@/views/views.map';
 
 
 const routeMap: Array<RouteRecordRaw> = [
+  // PUBLIC
+  {
+    path: '/login',
+    name: 'Login',
+    component: viewsMap.Login,
+  },
+
+  // PRIVATE
   {
     path: '/',
     name: 'Dashboard',

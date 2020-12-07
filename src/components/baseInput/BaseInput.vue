@@ -2,7 +2,7 @@
 .c-field-group.u-text--left.u-text--italic
   label.c-field__label(v-if="label") {{label}}
 
-  input.c-field__input.c-field__input--error(
+  input.c-field__input(
     :value="value" 
     @input="update" 
     v-bind="$attrs" 

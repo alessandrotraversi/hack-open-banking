@@ -78,8 +78,7 @@
 
 <script lang="ts">
 import { Options, Vue } from 'vue-class-component';
-import componentMap from '@/components/components.map'; // @ is an alias to /src
-
+import componentMap from '@/components/components.map'; 
 
 @Options({
   components: {
