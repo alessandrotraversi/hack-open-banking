@@ -71,9 +71,9 @@
           BaseButton.c-btn.c-btn--sm-brand-circular-filled
             font-awesome-icon(icon="times")/
       .o-popup__body
-        FiltersIA(v-if="filterPos === 0")
-        FiltersProfile(v-if="filterPos === 1")
-        FiltersUser(v-if="filterPos === 2")
+        FiltersProfile(v-if="filterPos === 0")
+        FiltersUser(v-if="filterPos === 1")
+        FiltersIA(v-if="filterPos === 2")
 </template>
 
 <script lang="ts">

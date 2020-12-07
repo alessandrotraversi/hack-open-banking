@@ -1,6 +1,6 @@
 <template lang="pug">
-.c-filter--profile ccc
-
+.c-filter--IA ccc
+  .c-filter__group
 </template>
 
 <script lang="ts">
