@@ -61,11 +61,14 @@
     )
       BaseButton.c-btn--md-brand-stroked Show details
       BaseButton.c-btn--md-brand-filled Save on wallet
+
+  | {{products}}
 </template>
 
 <script lang="ts">
 import { Options, Vue } from 'vue-class-component';
-import componentMap from '@/components/components.map'; // @ is an alias to /src
+import componentMap from '@/components/components.map';
+import ProductService from '@/core/services/productService'
 
 
 @Options({
@@ -80,6 +83,11 @@ import componentMap from '@/components/components.map'; // @ is an alias to /src
 export default class Dashboard extends Vue {
   pageTitle = 'Dashboard'
   pageSubtitle = 'short subtitle or call to actions'
+
+  get products () {
+    const list = ProductService.products(10)
+    return list
+  }
 
   mainEntityProduct = {
     productCompany: 'BNY Mellon Banco S.A.',

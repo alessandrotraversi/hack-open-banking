@@ -5,10 +5,9 @@ import utilsService from '@/core/services/utils'
 
 async function balance () {
   let total
-  const token = AuthService.getBearer() || '';
+  const token: any = AuthService.getBearer();
   const balanceUri = config.balancesUri;
   const headers = config.returnHeaders(token)
-  total = 0
 
   axios.get(balanceUri, { headers }).then(response => {
     total = response.data
@@ -24,6 +23,8 @@ async function balance () {
     const message = `Generic Error`
     utilsService.errorWrapper(400, message)
   })
+
+  return total
 }
 
 export default {

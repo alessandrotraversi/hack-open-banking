@@ -4,7 +4,7 @@ import AuthService from '@/core/services/authService'
 import utilsService from '@/core/services/utils'
 
 async function transactions () {
-    const token = AuthService.getBearer() || '';
+    const token: any = AuthService.getBearer();
     const transactionsUri = config.transactionsUri;
 
     try {

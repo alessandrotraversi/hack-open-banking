@@ -31,7 +31,7 @@ import AuthConfig from '@/core/config/_api.auth'
     BaseInput: componentMap.BaseInput
   }
 })
-export default class Products extends Vue {
+export default class Login extends Vue {
   loading = false
 
   async signIn () {
