@@ -37,7 +37,6 @@ $m1: 50px; $m2: 50px; $m3: 50px; $m4: 50px; $m5: 50px;
 $h1: 200px; $h2: 200px; $h3: 200px; $h4: 200px; $h5: 200px;
 %balance-body-layout{
   @include responsive-prop('height', $h1, $h2, $h3, $h4, $h5);
-  border: 1px solid #000; //TODO: temp
 }
 
 // BALANCE CHART LAYOUT

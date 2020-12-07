@@ -6,6 +6,7 @@
 
   .c-balance__body
     .c-balance__chart-wrapper
+      img(src="../../assets/images/chart.jpg" alt="")/
 
 </template>
 
@@ -21,3 +22,4 @@ export default class UserBalance extends Vue {
   history2 = ['2118.57', '2178.57', '2148.57', '2108.57', '2198.57', '2178.57', '2278.57']    
 }
 </script>
+
