@@ -4,7 +4,7 @@
 
   .u-row--left.sectionHeader
     BaseButton.btn.c-btn--md-brand-filled(v-on:click="openProfile()") change your profile
-    BaseButton.btn.c-btn--md-brand-stroked(v-on:click="openInterest()") define your interests
+    //BaseButton.btn.c-btn--md-brand-stroked(v-on:click="openInterest()") define your interests
     BaseButton.btn.c-btn--md-brand-stroked(v-on:click="openIA()") set up artificial intelligence
   
   .u-row--center-distributed
@@ -72,8 +72,8 @@
             font-awesome-icon(icon="times")/
       .o-popup__body
         FiltersProfile(v-if="filterPos === 0")
-        FiltersUser(v-if="filterPos === 1")
-        FiltersIA(v-if="filterPos === 2")
+        FiltersIA(v-if="filterPos === 1")
+        //FiltersUser(v-if="filterPos === 2")
 </template>
 
 <script lang="ts">
@@ -119,7 +119,7 @@ export default class Products extends Vue {
   openIA () {
     this.popupVisible = true
     this.filterName = 'Set up your IA'
-    this.filterPos = 2
+    this.filterPos = 1
   }
 }
 </script>

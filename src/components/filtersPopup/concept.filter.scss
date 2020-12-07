@@ -13,6 +13,7 @@
 $m1: 50px; $m2: 50px; $m3: 50px; $m4: 50px; $m5: 50px;
 %filter-profile-layout{
   @include responsive-prop('margin-top', $m1, $m2, $m3, $m4, $m5);
+  padding-right:20px;
   overflow: scroll;
   height: 60vh;
 }
@@ -54,6 +55,18 @@ $m1: 10px; $m2: 10px; $m3: 10px; $m4: 10px; $m5: 10px;
       @include extend-array('filter-profile-question-', 'layout', 'font');      
     }
     .c-filter__input-group{
+      @include extend-array('filter-profile-input-group-', 'layout');
+    }
+  }
+}
+
+.c-filter--IA{
+  @include extend-array('filter-profile-', 'layout');
+
+  .c-filter__group{
+    @include extend-array('filter-profile-group-', 'layout');
+    
+    .c-group__input{
       @include extend-array('filter-profile-input-group-', 'layout');
     }
   }
