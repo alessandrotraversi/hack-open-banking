@@ -3,9 +3,9 @@ import config from '@/core/config/_api.data'
 import AuthService from '@/core/services/authService'
 import utilsService from '@/core/services/utils'
 
-async function balance () {
+function balance () {
   let total
-  const token: any = AuthService.getBearer();
+  const token: string = AuthService.getBearer() || '';
   const balanceUri = config.balancesUri;
   const headers = config.returnHeaders(token)
 

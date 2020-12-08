@@ -2,11 +2,11 @@ import axios from 'axios'
 import config from '@/core/config/_api.products'
 import utilsService from '@/core/services/utils'
 
-async function products (qnt: number) {
+function products (qnt: number) {
   let items
-  const balanceUri = config.productsUri;
+  const base = config.productsUri;
 
-  axios.get(balanceUri + '?limit=' + qnt).then((response) => {
+  axios.get(base + '?limit=' + qnt).then((response) => {
     console.log(response)
     items = response.data
   }).catch(() => {

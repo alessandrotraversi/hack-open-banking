@@ -23,8 +23,8 @@ export default class UserBalance extends Vue {
 
 
   get total() {
-    //const totalBalance = BalanceService.balance()
-    const totalBalance = 0
+    const totalBalance = BalanceService.balance()
+    //const totalBalance = 0
     return totalBalance;
   }
 }

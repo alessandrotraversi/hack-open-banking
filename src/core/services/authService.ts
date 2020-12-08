@@ -27,27 +27,22 @@ function destroyBearer () {
    * @API
    ******************************
 */
-async function makeLogin () {
-  try {
-    const config = { headers: authConfig.headers };
+function makeLogin () {
+  const config = { headers: authConfig.headers };
+  const params = new URLSearchParams();
+  params.append("grant_type", "client_credentials")
 
-    const params = new URLSearchParams();
-    params.append("grant_type", "client_credentials");
+  axios.post(authConfig.authUri, params, config).then(response => {
+    const token = response.data.access_token
 
-    const { data } = await axios.post(authConfig.authUri, params, config);
-
-    const token = data.access_token
-
-    await setBearer(token)
+    setBearer(token)
 
     const message = `Login success`
-
     utilsService.responseWrapper({}, 200, message)
-  } catch (error) {
+  }).catch(error => {
     const message = `Login fail`
-
     utilsService.errorWrapper(error.response.statusCode, message)
-  }
+  })
 }
 
 

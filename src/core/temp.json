@@ -94,3 +94,73 @@ A do transactions é essa:
     ]
   }
 }
+
+
+{
+  "data": [
+    {
+      "aplicacao_minima": 100.0,
+      "benchmark": "CDI",
+      "class_lyze": "Multiestratégia",
+      "classe_risco": "Moderado",
+      "classificacao_cvm": "Multimercado",
+      "cnpj": "30.518.346/0001-47",
+      "cotizacao_resgate": 30.0,
+      "custodiante": "BNY Mellon Banco S.A.",
+      "id": 1001.0,
+      "inicio_fundo": "17/09/2018",
+      "liquidacao_resgate": 2.0,
+      "name": "Selection Multimercado Plus FIC FIM",
+      "patrimonio_liquido": "R$ 73.870.791,24",
+      "pl_medio_12m": "R$ 60.712.107,83",
+      "rentabilidade_12m": 5.75,
+      "rentabilidade_ano": 3.36,
+      "rentabilidade_mes": 0.32,
+      "risco": 15.0,
+      "taxa_adm": 0.85,
+      "taxa_adm_percent": "0.0"
+    },
+    {
+      "aplicacao_minima": 1.0,
+      "benchmark": "IBOV",
+      "class_lyze": "Ações Valor",
+      "classe_risco": "Moderado",
+      "classificacao_cvm": "Ações Valor",
+      "cnpj": "36.238.960/0001-98",
+      "cotizacao_resgate": 29.0,
+      "custodiante": "Itau Unibanco AS",
+      "id": 1144.0,
+      "inicio_fundo": "01/09/2017",
+      "liquidacao_resgate": 1.0,
+      "name": "LEBLON AÇÕES II",
+      "patrimonio_liquido": "R$ 524.483.688,00",
+      "pl_medio_12m": "R$ 340.325.823,00",
+      "rentabilidade_12m": -9.11,
+      "rentabilidade_ano": -9.11,
+      "rentabilidade_mes": 0.77,
+      "risco": 27.0,
+      "taxa_adm": 2.0,
+      "taxa_adm_percent": "2.0"
+    },
+    {
+      "aplicacao_minima": 100.0,
+      "benchmark": "CDI",
+      "class_lyze": "Multiestratégia",
+      "classe_risco": "Moderado",
+      "classificacao_cvm": "Multimercado",
+      "cnpj": "30.518.346/0001-47",
+      "cotizacao_resgate": 30.0,
+      "custodiante": "BNY Mellon Banco S.A.",
+      "id": 1001.0,
+      "inicio_fundo": "17/09/2018",
+      "liquidacao_resgate": 2.0,
+      "name": "Selection Multimercado Plus FIC FIM",
+      "patrimonio_liquido": "R$ 73.870.791,24",
+      "pl_medio_12m": "R$ 60.712.107,83",
+      "rentabilidade_12m": 5.75,
+      "rentabilidade_ano": 3.36,
+      "rentabilidade_mes": 0.32,
+      "risco": 15.0,
+      "taxa_adm": 0.85,
+      "taxa_adm_percent": "0.0"
+    },]}

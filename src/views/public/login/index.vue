@@ -1,5 +1,5 @@
 <template lang="pug">
-form(v-on:submit.prevent="signIn")
+form
   BaseInput(
     label="Username"
     type="text"
@@ -15,15 +15,13 @@ form(v-on:submit.prevent="signIn")
     :disabled="loading"
     :error="err"
   )
-  input(type="submit" :disabled="loading" value="Enter")
+  BaseButton.c-btn--md-brand-filled(v-on:click="signIn()") Enter
 </template>
 
 <script>
 import { Options, Vue } from 'vue-class-component'
 import componentMap from '@/components/components.map'
 import AuthService from '@/core/services/authService'
-
-import AuthConfig from '@/core/config/_api.auth'
 
 @Options({
   components: {
@@ -40,7 +38,7 @@ export default class Login extends Vue {
 
       await AuthService.makeLogin()
 
-      window.location.reload();
+      //window.location.reload();
     } catch (error) {
       console.log(error);
     } finally {
